@@ -1,5 +1,5 @@
 # 💫 About Me:
-Computer Science student aspiring to become a Software Developer. Currently building projects to improve my coding skills and gain real-world experience. Always learning and working towards becoming better every day.
+Computer Science student aiming to work as a Software Developer. Focused on building practical, real-world projects to strengthen problem-solving skills and develop clean, efficient code. Actively improving my knowledge of software development principles and best practices.
 
 
 ## 🌐 Socials:
